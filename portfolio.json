@@ -1,5 +1,5 @@
 {
-    "cash": 16479.42725665001,
+    "cash": 1443.3492842900068,
     "holdings": {
         "SHREEJISPG.NS": {
             "shares": 17,
@@ -10,13 +10,13 @@
         "GCSL.NS": {
             "shares": 20,
             "entry_price": 724.5351750000001,
-            "peak_price": 852.45,
+            "peak_price": 853.8,
             "entry_date": "2026-10-12"
         },
         "CUPID.NS": {
             "shares": 38,
             "entry_price": 341.01075000000003,
-            "peak_price": 389.5,
+            "peak_price": 419.95,
             "entry_date": "2026-11-02"
         },
         "TFCILTD.NS": {
@@ -28,33 +28,39 @@
         "ATHERENERG.NS": {
             "shares": 7,
             "entry_price": 1777.2619,
-            "peak_price": 1979.2,
+            "peak_price": 2002.8,
             "entry_date": "2026-11-02"
-        },
-        "RPEL.NS": {
-            "shares": 6,
-            "entry_price": 1980.1658000000002,
-            "peak_price": 1977.2,
-            "entry_date": "2026-11-16"
-        },
-        "ORIENTHOT.NS": {
-            "shares": 76,
-            "entry_price": 175.42274,
-            "peak_price": 180.04,
-            "entry_date": "2026-11-16"
         },
         "SAILIFE.NS": {
             "shares": 7,
             "entry_price": 1811.81365,
-            "peak_price": 1812.6,
+            "peak_price": 1827.6,
             "entry_date": "2026-11-23"
         },
-        "DIVISLAB.NS": {
-            "shares": 1,
-            "entry_price": 11219.8045,
-            "peak_price": 11716.5,
-            "entry_date": "2026-11-23"
+        "WELSPUNLIV.NS": {
+            "shares": 46,
+            "entry_price": 287.21017,
+            "peak_price": 286.78,
+            "entry_date": "2026-12-01"
+        },
+        "UNIMECH.NS": {
+            "shares": 7,
+            "entry_price": 1866.5957,
+            "peak_price": 1863.8,
+            "entry_date": "2026-12-01"
+        },
+        "SBC.NS": {
+            "shares": 190,
+            "entry_price": 70.20515,
+            "peak_price": 70.1,
+            "entry_date": "2026-12-01"
+        },
+        "LAURUSLABS.NS": {
+            "shares": 5,
+            "entry_price": 2577.56055,
+            "peak_price": 2573.7,
+            "entry_date": "2026-12-01"
         }
     },
-    "last_week": 48
+    "last_week": 49
 }
