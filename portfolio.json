@@ -10,13 +10,13 @@
         "GCSL.NS": {
             "shares": 20,
             "entry_price": 724.5351750000001,
-            "peak_price": 868.55,
+            "peak_price": 871.4,
             "entry_date": "2026-10-12"
         },
         "CUPID.NS": {
             "shares": 38,
             "entry_price": 341.01075000000003,
-            "peak_price": 431.15,
+            "peak_price": 439.9,
             "entry_date": "2026-11-02"
         },
         "TFCILTD.NS": {
@@ -58,7 +58,7 @@
         "LAURUSLABS.NS": {
             "shares": 5,
             "entry_price": 2577.56055,
-            "peak_price": 2573.7,
+            "peak_price": 2592.0,
             "entry_date": "2026-12-01"
         }
     },
