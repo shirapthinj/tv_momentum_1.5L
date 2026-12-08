@@ -1,28 +1,28 @@
 {
-    "cash": 1443.3492842900068,
+    "cash": 3945.8827342900076,
     "holdings": {
         "SHREEJISPG.NS": {
             "shares": 17,
             "entry_price": 824.7352500000001,
-            "peak_price": 929.7,
+            "peak_price": 929.9,
             "entry_date": "2026-10-12"
         },
         "GCSL.NS": {
             "shares": 20,
             "entry_price": 724.5351750000001,
-            "peak_price": 871.4,
+            "peak_price": 881.7,
             "entry_date": "2026-10-12"
         },
         "CUPID.NS": {
             "shares": 38,
             "entry_price": 341.01075000000003,
-            "peak_price": 439.9,
+            "peak_price": 453.75,
             "entry_date": "2026-11-02"
         },
         "TFCILTD.NS": {
             "shares": 83,
             "entry_price": 158.19694,
-            "peak_price": 174.94,
+            "peak_price": 175.82,
             "entry_date": "2026-11-02"
         },
         "ATHERENERG.NS": {
@@ -31,36 +31,36 @@
             "peak_price": 2002.8,
             "entry_date": "2026-11-02"
         },
-        "SAILIFE.NS": {
-            "shares": 7,
-            "entry_price": 1811.81365,
-            "peak_price": 1877.5,
-            "entry_date": "2026-11-23"
-        },
         "WELSPUNLIV.NS": {
             "shares": 46,
             "entry_price": 287.21017,
             "peak_price": 291.05,
             "entry_date": "2026-12-01"
         },
-        "UNIMECH.NS": {
-            "shares": 7,
-            "entry_price": 1866.5957,
-            "peak_price": 1914.2,
-            "entry_date": "2026-12-01"
-        },
         "SBC.NS": {
             "shares": 190,
             "entry_price": 70.20515,
-            "peak_price": 72.39,
+            "peak_price": 73.7,
             "entry_date": "2026-12-01"
         },
-        "LAURUSLABS.NS": {
-            "shares": 5,
-            "entry_price": 2577.56055,
-            "peak_price": 2592.0,
-            "entry_date": "2026-12-01"
+        "SIGMAADV.NS": {
+            "shares": 12,
+            "entry_price": 1058.835875,
+            "peak_price": 1057.25,
+            "entry_date": "2026-12-08"
+        },
+        "MONOLITH.NS": {
+            "shares": 8,
+            "entry_price": 1641.9091750000002,
+            "peak_price": 1639.45,
+            "entry_date": "2026-12-08"
+        },
+        "DIVISLAB.NS": {
+            "shares": 1,
+            "entry_price": 12894.3125,
+            "peak_price": 12875.0,
+            "entry_date": "2026-12-08"
         }
     },
-    "last_week": 49
+    "last_week": 50
 }
