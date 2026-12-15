@@ -1,5 +1,5 @@
 {
-    "cash": 3945.8827342900076,
+    "cash": 7044.080064190015,
     "holdings": {
         "SHREEJISPG.NS": {
             "shares": 17,
@@ -10,14 +10,8 @@
         "GCSL.NS": {
             "shares": 20,
             "entry_price": 724.5351750000001,
-            "peak_price": 890.1,
+            "peak_price": 896.75,
             "entry_date": "2026-10-12"
-        },
-        "CUPID.NS": {
-            "shares": 38,
-            "entry_price": 341.01075000000003,
-            "peak_price": 469.5,
-            "entry_date": "2026-11-02"
         },
         "TFCILTD.NS": {
             "shares": 83,
@@ -28,19 +22,13 @@
         "ATHERENERG.NS": {
             "shares": 7,
             "entry_price": 1777.2619,
-            "peak_price": 2032.9,
+            "peak_price": 2050.7,
             "entry_date": "2026-11-02"
-        },
-        "WELSPUNLIV.NS": {
-            "shares": 46,
-            "entry_price": 287.21017,
-            "peak_price": 291.9,
-            "entry_date": "2026-12-01"
         },
         "SBC.NS": {
             "shares": 190,
             "entry_price": 70.20515,
-            "peak_price": 75.45,
+            "peak_price": 81.28,
             "entry_date": "2026-12-01"
         },
         "SIGMAADV.NS": {
@@ -49,18 +37,30 @@
             "peak_price": 1060.3,
             "entry_date": "2026-12-08"
         },
-        "MONOLITH.NS": {
-            "shares": 8,
-            "entry_price": 1641.9091750000002,
-            "peak_price": 1639.45,
-            "entry_date": "2026-12-08"
-        },
         "DIVISLAB.NS": {
             "shares": 1,
             "entry_price": 12894.3125,
-            "peak_price": 12875.0,
+            "peak_price": 12916.0,
             "entry_date": "2026-12-08"
+        },
+        "SAILIFE.NS": {
+            "shares": 6,
+            "entry_price": 2055.2783,
+            "peak_price": 2052.2,
+            "entry_date": "2026-12-15"
+        },
+        "KRISHANA.NS": {
+            "shares": 57,
+            "entry_price": 245.13715500000004,
+            "peak_price": 244.77,
+            "entry_date": "2026-12-15"
+        },
+        "RATNAVEER.NS": {
+            "shares": 27,
+            "entry_price": 514.420475,
+            "peak_price": 513.65,
+            "entry_date": "2026-12-15"
         }
     },
-    "last_week": 50
+    "last_week": 51
 }
