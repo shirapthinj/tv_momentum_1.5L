@@ -22,13 +22,13 @@
         "ATHERENERG.NS": {
             "shares": 7,
             "entry_price": 1777.2619,
-            "peak_price": 2050.7,
+            "peak_price": 2175.0,
             "entry_date": "2026-11-02"
         },
         "SBC.NS": {
             "shares": 190,
             "entry_price": 70.20515,
-            "peak_price": 82.71,
+            "peak_price": 83.54,
             "entry_date": "2026-12-01"
         },
         "SIGMAADV.NS": {
@@ -46,19 +46,19 @@
         "SAILIFE.NS": {
             "shares": 6,
             "entry_price": 2055.2783,
-            "peak_price": 2089.4,
+            "peak_price": 2157.0,
             "entry_date": "2026-12-15"
         },
         "KRISHANA.NS": {
             "shares": 57,
             "entry_price": 245.13715500000004,
-            "peak_price": 244.77,
+            "peak_price": 245.14,
             "entry_date": "2026-12-15"
         },
         "RATNAVEER.NS": {
             "shares": 27,
             "entry_price": 514.420475,
-            "peak_price": 513.65,
+            "peak_price": 514.3,
             "entry_date": "2026-12-15"
         }
     },
