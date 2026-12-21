@@ -1,16 +1,16 @@
 {
-    "cash": 7044.080064190015,
+    "cash": 8078.4497984400095,
     "holdings": {
         "SHREEJISPG.NS": {
             "shares": 17,
             "entry_price": 824.7352500000001,
-            "peak_price": 958.3,
+            "peak_price": 958.75,
             "entry_date": "2026-10-12"
         },
         "GCSL.NS": {
             "shares": 20,
             "entry_price": 724.5351750000001,
-            "peak_price": 914.75,
+            "peak_price": 915.4,
             "entry_date": "2026-10-12"
         },
         "TFCILTD.NS": {
@@ -22,7 +22,7 @@
         "ATHERENERG.NS": {
             "shares": 7,
             "entry_price": 1777.2619,
-            "peak_price": 2200.1,
+            "peak_price": 2205.0,
             "entry_date": "2026-11-02"
         },
         "SBC.NS": {
@@ -31,36 +31,36 @@
             "peak_price": 83.54,
             "entry_date": "2026-12-01"
         },
-        "SIGMAADV.NS": {
-            "shares": 12,
-            "entry_price": 1058.835875,
-            "peak_price": 1060.3,
-            "entry_date": "2026-12-08"
-        },
         "DIVISLAB.NS": {
             "shares": 1,
             "entry_price": 12894.3125,
             "peak_price": 12916.0,
             "entry_date": "2026-12-08"
         },
-        "SAILIFE.NS": {
-            "shares": 6,
-            "entry_price": 2055.2783,
-            "peak_price": 2157.0,
-            "entry_date": "2026-12-15"
-        },
         "KRISHANA.NS": {
             "shares": 57,
             "entry_price": 245.13715500000004,
-            "peak_price": 245.37,
+            "peak_price": 246.15,
             "entry_date": "2026-12-15"
         },
         "RATNAVEER.NS": {
             "shares": 27,
             "entry_price": 514.420475,
-            "peak_price": 514.3,
+            "peak_price": 514.55,
             "entry_date": "2026-12-15"
+        },
+        "MBAPL.NS": {
+            "shares": 71,
+            "entry_price": 196.97502000000003,
+            "peak_price": 196.68,
+            "entry_date": "2026-12-21"
+        },
+        "SANSERA.NS": {
+            "shares": 2,
+            "entry_price": 5278.505900000001,
+            "peak_price": 5270.6,
+            "entry_date": "2026-12-21"
         }
     },
-    "last_week": 51
+    "last_week": 52
 }
