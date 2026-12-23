@@ -1,5 +1,5 @@
 {
-    "cash": 8078.4497984400095,
+    "cash": 16957.561123440013,
     "holdings": {
         "SHREEJISPG.NS": {
             "shares": 17,
@@ -40,13 +40,7 @@
         "KRISHANA.NS": {
             "shares": 57,
             "entry_price": 245.13715500000004,
-            "peak_price": 246.15,
-            "entry_date": "2026-12-15"
-        },
-        "RATNAVEER.NS": {
-            "shares": 27,
-            "entry_price": 514.420475,
-            "peak_price": 514.55,
+            "peak_price": 246.71,
             "entry_date": "2026-12-15"
         },
         "MBAPL.NS": {
@@ -58,7 +52,7 @@
         "SANSERA.NS": {
             "shares": 2,
             "entry_price": 5278.505900000001,
-            "peak_price": 5270.6,
+            "peak_price": 5347.7,
             "entry_date": "2026-12-21"
         }
     },
