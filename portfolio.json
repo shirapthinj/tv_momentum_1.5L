@@ -1,5 +1,5 @@
 {
-    "cash": 16957.561123440013,
+    "cash": 30310.461683440015,
     "holdings": {
         "SHREEJISPG.NS": {
             "shares": 17,
@@ -12,12 +12,6 @@
             "entry_price": 724.5351750000001,
             "peak_price": 915.4,
             "entry_date": "2026-10-12"
-        },
-        "TFCILTD.NS": {
-            "shares": 83,
-            "entry_price": 158.19694,
-            "peak_price": 176.67,
-            "entry_date": "2026-11-02"
         },
         "ATHERENERG.NS": {
             "shares": 7,
@@ -34,13 +28,13 @@
         "DIVISLAB.NS": {
             "shares": 1,
             "entry_price": 12894.3125,
-            "peak_price": 12924.0,
+            "peak_price": 12929.0,
             "entry_date": "2026-12-08"
         },
         "KRISHANA.NS": {
             "shares": 57,
             "entry_price": 245.13715500000004,
-            "peak_price": 246.71,
+            "peak_price": 247.22,
             "entry_date": "2026-12-15"
         },
         "MBAPL.NS": {
@@ -52,7 +46,7 @@
         "SANSERA.NS": {
             "shares": 2,
             "entry_price": 5278.505900000001,
-            "peak_price": 5347.7,
+            "peak_price": 5393.2,
             "entry_date": "2026-12-21"
         }
     },
