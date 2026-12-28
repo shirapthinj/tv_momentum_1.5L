@@ -1,40 +1,22 @@
 {
-    "cash": 30310.461683440015,
+    "cash": 6645.450428190014,
     "holdings": {
-        "SHREEJISPG.NS": {
-            "shares": 17,
-            "entry_price": 824.7352500000001,
-            "peak_price": 958.75,
-            "entry_date": "2026-10-12"
-        },
-        "GCSL.NS": {
-            "shares": 20,
-            "entry_price": 724.5351750000001,
-            "peak_price": 915.4,
-            "entry_date": "2026-10-12"
-        },
         "ATHERENERG.NS": {
             "shares": 7,
             "entry_price": 1777.2619,
             "peak_price": 2205.0,
             "entry_date": "2026-11-02"
         },
-        "SBC.NS": {
-            "shares": 190,
-            "entry_price": 70.20515,
-            "peak_price": 83.54,
-            "entry_date": "2026-12-01"
-        },
         "DIVISLAB.NS": {
             "shares": 1,
             "entry_price": 12894.3125,
-            "peak_price": 12929.0,
+            "peak_price": 12954.0,
             "entry_date": "2026-12-08"
         },
         "KRISHANA.NS": {
             "shares": 57,
             "entry_price": 245.13715500000004,
-            "peak_price": 247.22,
+            "peak_price": 250.36,
             "entry_date": "2026-12-15"
         },
         "MBAPL.NS": {
@@ -48,7 +30,37 @@
             "entry_price": 5278.505900000001,
             "peak_price": 5393.2,
             "entry_date": "2026-12-21"
+        },
+        "KALYANKJIL.NS": {
+            "shares": 19,
+            "entry_price": 714.97085,
+            "peak_price": 713.9,
+            "entry_date": "2026-12-28"
+        },
+        "SETL.NS": {
+            "shares": 24,
+            "entry_price": 557.785425,
+            "peak_price": 556.95,
+            "entry_date": "2026-12-28"
+        },
+        "SHADOWFAX.NS": {
+            "shares": 43,
+            "entry_price": 313.06890000000004,
+            "peak_price": 312.6,
+            "entry_date": "2026-12-28"
+        },
+        "CRAFTSMAN.NS": {
+            "shares": 1,
+            "entry_price": 13395.0625,
+            "peak_price": 13375.0,
+            "entry_date": "2026-12-28"
+        },
+        "CPPLUS.NS": {
+            "shares": 3,
+            "entry_price": 4420.0201,
+            "peak_price": 4413.4,
+            "entry_date": "2026-12-28"
         }
     },
-    "last_week": 52
+    "last_week": 53
 }
