@@ -10,19 +10,19 @@
         "DIVISLAB.NS": {
             "shares": 1,
             "entry_price": 12894.3125,
-            "peak_price": 12954.0,
+            "peak_price": 13253.0,
             "entry_date": "2026-12-08"
         },
         "KRISHANA.NS": {
             "shares": 57,
             "entry_price": 245.13715500000004,
-            "peak_price": 250.36,
+            "peak_price": 258.48,
             "entry_date": "2026-12-15"
         },
         "MBAPL.NS": {
             "shares": 71,
             "entry_price": 196.97502000000003,
-            "peak_price": 196.68,
+            "peak_price": 198.29,
             "entry_date": "2026-12-21"
         },
         "SANSERA.NS": {
@@ -34,25 +34,25 @@
         "KALYANKJIL.NS": {
             "shares": 19,
             "entry_price": 714.97085,
-            "peak_price": 713.9,
+            "peak_price": 726.0,
             "entry_date": "2026-12-28"
         },
         "SETL.NS": {
             "shares": 24,
             "entry_price": 557.785425,
-            "peak_price": 556.95,
+            "peak_price": 557.25,
             "entry_date": "2026-12-28"
         },
         "SHADOWFAX.NS": {
             "shares": 43,
             "entry_price": 313.06890000000004,
-            "peak_price": 312.6,
+            "peak_price": 322.25,
             "entry_date": "2026-12-28"
         },
         "CRAFTSMAN.NS": {
             "shares": 1,
             "entry_price": 13395.0625,
-            "peak_price": 13375.0,
+            "peak_price": 13641.0,
             "entry_date": "2026-12-28"
         },
         "CPPLUS.NS": {
