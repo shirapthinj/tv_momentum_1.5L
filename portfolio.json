@@ -10,7 +10,7 @@
         "DIVISLAB.NS": {
             "shares": 1,
             "entry_price": 12894.3125,
-            "peak_price": 13253.0,
+            "peak_price": 13290.0,
             "entry_date": "2026-12-08"
         },
         "KRISHANA.NS": {
@@ -28,7 +28,7 @@
         "SANSERA.NS": {
             "shares": 2,
             "entry_price": 5278.505900000001,
-            "peak_price": 5393.2,
+            "peak_price": 5511.5,
             "entry_date": "2026-12-21"
         },
         "KALYANKJIL.NS": {
@@ -46,19 +46,19 @@
         "SHADOWFAX.NS": {
             "shares": 43,
             "entry_price": 313.06890000000004,
-            "peak_price": 322.25,
+            "peak_price": 335.1,
             "entry_date": "2026-12-28"
         },
         "CRAFTSMAN.NS": {
             "shares": 1,
             "entry_price": 13395.0625,
-            "peak_price": 13641.0,
+            "peak_price": 14193.0,
             "entry_date": "2026-12-28"
         },
         "CPPLUS.NS": {
             "shares": 3,
             "entry_price": 4420.0201,
-            "peak_price": 4413.4,
+            "peak_price": 4720.5,
             "entry_date": "2026-12-28"
         }
     },
